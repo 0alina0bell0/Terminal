@@ -13,7 +13,7 @@ import kotlin.math.roundToInt
 data class TerminalState(
     val barList: List<Bar>,
     val visibleBarsCount: Int = 100,
-    val terminalWidth: Float = 0f,
+    val terminalWidth: Float = 1f,
     val terminalHeight: Float = 1f,
     val scrolledBy: Float = 0f
 ) : Parcelable {
@@ -35,6 +35,7 @@ data class TerminalState(
 
     val pxPerPoint: Float
         get() = terminalHeight / (max - min)
+
 }
 
 @Composable
